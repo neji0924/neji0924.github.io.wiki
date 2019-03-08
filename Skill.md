@@ -17,7 +17,7 @@
 
 - 使用 [Laravel Gates](https://laravel.com/docs/5.8/authorization#gates) 及 [Laravel Policies](https://laravel.com/docs/5.8/authorization#creating-policies) 做 RBAC
 
-- 使用 [Laravel Events](https://laravel.com/docs/5.8/events) 實現現觀察者模式
+- 使用 [Laravel Events](https://laravel.com/docs/5.8/events) 實現觀察者模式
 
 - 使用 [Laravel Broadcasting](https://laravel.com/docs/5.8/broadcasting) 及 [Laravel Echo](https://github.com/laravel/echo) 做廣播
 
