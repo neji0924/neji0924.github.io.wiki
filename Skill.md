@@ -1,6 +1,10 @@
 # Laravel
 - 使用 [Laravel Routing](https://laravel.com/docs/5.8/routing) + [Eloquent Resources](https://laravel.com/docs/5.8/eloquent-resources) 製作 RESTful API
 
+- 使用 [Laravel Migrations](https://laravel.com/docs/5.8/migrations) 維護資料庫結構
+
+- 使用 [Laravel ORM](https://laravel.com/docs/5.8/eloquent) 操作資料庫
+
 - 使用 [Laravel Localization](https://laravel.com/docs/5.8/localization) 實作多國語系
 
 - 使用 [Laravel Validation](https://laravel.com/docs/5.8/validation) 做 Post 資料驗證
