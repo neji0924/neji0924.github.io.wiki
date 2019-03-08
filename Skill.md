@@ -5,4 +5,24 @@
 
 - 使用 [Laravel Middleware](https://laravel.com/docs/5.8/middleware) 做中介層
 
+- 使用 [Laravel View Composers](https://laravel.com/docs/5.8/views#view-composers) 做 view 組件
+
+- 使用 [Laravel Gates](https://laravel.com/docs/5.8/authorization#gates) 及 [Laravel Policies](https://laravel.com/docs/5.8/authorization#creating-policies) 做 RBAC
+
+- 使用 [Laravel Events](https://laravel.com/docs/5.8/events) 實現現觀察者模式
+
+- 使用 [Laravel Broadcasting](https://laravel.com/docs/5.8/broadcasting) 及 [Laravel Echo](https://github.com/laravel/echo) 做廣播
+
+- 使用 [Laravel Filesystem](https://laravel.com/docs/5.8/filesystem) 做檔案操作 ( 本地端、s3 )
+
+- 使用 [Laravel Queues](https://laravel.com/docs/5.8/queues) 及[Redis](https://redis.io/) 做佇列
+
+- 使用 [Laravel Task Scheduling](https://laravel.com/docs/5.8/scheduling) 及 Crontab 做排程
+
+- 使用 Laravel Macro 做擴充功能
+
+- 使用 Laravel Pipeline 實現 責任鏈模式
+
+
+
 
