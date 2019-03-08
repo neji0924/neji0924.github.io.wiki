@@ -7,6 +7,8 @@
 
 - 使用 [Laravel Middleware](https://laravel.com/docs/5.8/middleware) 做中介層
 
+- 使用 [Laravel Artisan Console](https://laravel.com/docs/5.8/artisan) 製作 CLI 工具
+
 - 使用 [Laravel View Composers](https://laravel.com/docs/5.8/views#view-composers) 做 view 組件
 
 - 使用 [Laravel Gates](https://laravel.com/docs/5.8/authorization#gates) 及 [Laravel Policies](https://laravel.com/docs/5.8/authorization#creating-policies) 做 RBAC
